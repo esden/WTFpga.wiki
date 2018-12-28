@@ -1,5 +1,5 @@
 
-To set up the Toolchain on OSX Darwin you need to run the following with brew
+To set up the Toolchain on OSX Darwin you need to run the following with **_homebrew_**
 
     brew install cmake python
     brew install boost --with-python
